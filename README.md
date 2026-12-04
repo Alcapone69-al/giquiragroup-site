@@ -43,3 +43,13 @@ O carrossel da página Produtos mostra as 7 categorias (`PLINES`). Ao clicar num
 e a página desce até ela (também abre por link direto, ex.: `produtos.html#telemoveis`).
 Acrescentar itens a `PRODUCTS` com nome, fotografia, preço opcional e `category` igual ao nome da categoria
 (ex.: "Telemóveis"). Categoria sem produtos mostra um botão para perguntar pelo WhatsApp.
+
+## Faturação (`/faturacao/`)
+
+Sistema interno de cotações, faturas proforma e pagamentos das empresas do grupo.
+Não emite faturas fiscais: essas saem do programa certificado pela AT.
+
+- Página: `faturacao/index.html` · ligação à base de dados: `faturacao/config.js`
+- Base de dados (Supabase): `faturacao/supabase.sql` (tabelas e regras de acesso) e `faturacao/catalogo.sql` (produtos iniciais)
+- Sem `config.js` preenchido, funciona em modo de demonstração (dados só no aparelho)
+- Bibliotecas em `faturacao/vendor/`: supabase-js 2.120.0, html2canvas 1.4.1, jsPDF 2.5.1 (licença MIT)
