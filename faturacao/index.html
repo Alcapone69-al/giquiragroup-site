@@ -143,7 +143,7 @@ body.locked header.top,body.locked #app,body.locked #stat{display:none}
 @media(max-width:760px){#auth{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}#auth .pane{place-items:start center}#auth .side{padding:22px 20px;flex-direction:row;align-items:center}#auth .side h1,#auth .side p,#auth .side img.s{display:none}}
 </style>
 <section id="auth" hidden aria-label="Entrar">
-  <div class="side"><img class="l" src="../media/brand/giquira-logo-horizontal-branco.webp" alt="Giquira Group"><img class="s" src="../media/brand/giquira-simbolo.webp" alt=""><div><h1>Faturação do grupo.</h1><p>Cotações, faturas proforma e pagamentos da Giquira Group, Compan Services e FA Electronic Services.</p></div></div>
+  <div class="side"><img class="l" src="../media/brand/giquira-logo-horizontal-branco.webp" alt="Giquira Group"><img class="s" src="../media/brand/giquira-simbolo.webp" alt=""><div><h1>Faturação do grupo.</h1><p>Cotações, faturas proforma e pagamentos da Giquira Group, Compan Services e Sunshine.</p></div></div>
   <div class="pane"><form id="authf" novalidate>
     <h2 id="aT">Entrar</h2>
     <p class="msg" id="aMsg" role="status"></p>
@@ -263,7 +263,6 @@ const ADDR='Av. Emília Dause, N.º 948, R/C — Maputo, Moçambique',TEL='+258 
 const DEF={iva:16,dueDays:15,validDays:30,footer:'Processado por computador.',entities:[
  {id:'gg',code:'GG',name:'Giquira Group',nuit:'',address:ADDR,phone:TEL,email:MAIL,bank:''},
  {id:'cs',code:'CS',name:'Compan Services, Lda',nuit:'',address:ADDR,phone:TEL,email:MAIL,bank:''},
- {id:'fa',code:'FA',name:'FA Solution',nuit:'',address:ADDR,phone:TEL,email:MAIL,bank:''},
  {id:'ss',code:'SS',name:'Sunshine',nuit:'',address:ADDR,phone:TEL,email:MAIL,bank:''}]};
 const S={settings:null,clients:[],products:[],docs:[]};
 const cfg=()=>S.settings||DEF;
