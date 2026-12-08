@@ -52,4 +52,5 @@ Não emite faturas fiscais: essas saem do programa certificado pela AT.
 - Página: `faturacao/index.html` · ligação à base de dados: `faturacao/config.js`
 - Base de dados (Supabase): `faturacao/supabase.sql` (tabelas e regras de acesso) e `faturacao/catalogo.sql` (produtos iniciais)
 - Sem `config.js` preenchido, funciona em modo de demonstração (dados só no aparelho)
-- Bibliotecas em `faturacao/vendor/`: supabase-js 2.120.0, html2canvas 1.4.1, jsPDF 2.5.1 (licença MIT)
+- Bibliotecas em `faturacao/vendor/`: supabase-js 2.120.0, jsPDF 2.5.1 + jspdf-autotable 3.8.4 (PDF com texto vetorial), SheetJS xlsx 0.18.5 (importar Excel/CSV) — licenças MIT/Apache-2.0
+- O catálogo aprende com cada cotação e proforma: produtos novos entram em "Das cotações" e cada produto guarda os últimos 12 preços cotados
